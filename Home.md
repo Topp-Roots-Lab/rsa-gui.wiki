@@ -1,0 +1,61 @@
+1) Preliminary patches and updates.    2.5 months  
+  a) Become familiar with some parts of code.  
+  b) Check current process load on server and adjust parallelization.  
+  c) Automatically update table after making changes in review window.  
+  d) After selecting multiple datasets for an operation, show all errors in single window, and provide option to remove bad datasets from operation.  
+  e) Apply scale factor to all 72 images in batch.  
+  f) Fix resizing bugs after zoom.  
+  g) Do cropping in single step instead of 2 steps.  
+  h) Integrate a new reconstruction algorithm, with new UI for taking parameters.  
+  i) Integrate new version of gia_roots, with new UI for taking parameters.  
+  
+2) Integrating with database.    5 months  
+  a) Become familiar with entire code.  
+  b) Evaluate, choose and install correct DB system.  
+  c) Design DB structure, with entities like "species", "experiment", "jar", "date", "run", "user", "config", etc.  
+  d) Create indexes to increase performance.  
+  e) Set up DB backups.  
+  f) Build data access layer in rsa-gia, make it easy to switch to another DB system in the future.  
+  g) Rewrite all file scan & parsing features in rsa-gia to use DB instead.  
+  h) Create UI windows to edit metadata in DB, like species, experiment, etc.  
+  i) Write script to do one-time scan of existing directory structure and import everything into DB.  
+  j) Write documentation on DB installation instructions.  
+  
+3) Improvements to main window.    1 month 
+  a) Improve filtering options.  
+  b) Fix bugs in "Edit columns", e.g. missing RootworkPerspective columns and slow start.  
+  c) Show metadata about each experiment.  
+  d) Show better date & time information.  
+  
+4) Improvements to review window and run selection windows.    1.5 months  
+  a) Show more useful information inside parentheses.  
+  b) Create better UI to make it faster to use.  
+  c) In run selection window, show all runs instead of only saved runs.  
+  d) In run selection window, allow multiple selection.  
+  e) Add filtering options.  
+  
+5) Better gia_roots launch experience.    1 month 
+  a) Create new GUI window that takes gia_roots parameters and saves config file automatically.  
+  b) Run gia_roots with entered parameters, show thumbnails from inside rsa-gia, and allow revision of parameters.  
+  c) Make it optional to calculate descriptors.  
+  
+6) Better Rootwork launch experience.    1 week 
+  a) Show results automatically in Meshlab.  
+  b) Any other minor improvements.  
+    
+7) Integrating new algorithms.    3 weeks 
+  a) Refactor and comment code to make it easy to integrate new 3D reconstruction algorithms.  
+  b) Write documentation on how to do this in the future.  
+  
+8) Improvements to QC.    < 1 week 
+  a) Fix QC2 window thumbnail visibility problem.  
+  
+9) Creating program package.    3 weeks 
+  a) Allow easy installation on new computers in lab, resulting in more parallelization.  
+  b) Allow easy installation in collaborators' labs.  
+  
+10) Unclear tasks.  
+  a) Fix QC3 bugs. ?  
+  b) Add stronger QC features. ?  
+  c) Investigate how to do 3D reconstruction before segmentation. ?  
+  d) Support different types of input images. ?  
