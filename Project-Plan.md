@@ -21,7 +21,7 @@
   i) Write script to do one-time scan of existing directory structure and import everything into DB.  
   j) Write documentation on DB installation instructions.  
   
-3) Improvements to main window.    1 month 
+3) Improvements to main window.    1 month  
   a) Improve filtering options.  
   b) Fix bugs in "Edit columns", e.g. missing RootworkPerspective columns and slow start.  
   c) Show metadata about each experiment.  
@@ -34,23 +34,23 @@
   d) In run selection window, allow multiple selection.  
   e) Add filtering options.  
   
-5) Better gia_roots launch experience.    1 month 
+5) Better gia_roots launch experience.    1 month  
   a) Create new GUI window that takes gia_roots parameters and saves config file automatically.  
   b) Run gia_roots with entered parameters, show thumbnails from inside rsa-gia, and allow revision of parameters.  
   c) Make it optional to calculate descriptors.  
   
-6) Better Rootwork launch experience.    1 week 
+6) Better Rootwork launch experience.    1 week  
   a) Show results automatically in Meshlab.  
   b) Any other minor improvements.  
     
-7) Integrating new algorithms.    3 weeks 
+7) Integrating new algorithms.    3 weeks  
   a) Refactor and comment code to make it easy to integrate new 3D reconstruction algorithms.  
   b) Write documentation on how to do this in the future.  
   
-8) Improvements to QC.    < 1 week 
+8) Improvements to QC.    < 1 week  
   a) Fix QC2 window thumbnail visibility problem.  
   
-9) Creating program package.    3 weeks 
+9) Creating program package.    3 weeks  
   a) Allow easy installation on new computers in lab, resulting in more parallelization.  
   b) Allow easy installation in collaborators' labs.  
   
