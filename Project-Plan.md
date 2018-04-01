@@ -6,8 +6,6 @@
   e) Apply scale factor to all 72 images in batch.  
   f) Fix resizing bugs after zoom.  
   g) Do cropping in single step instead of 2 steps.  
-  h) Integrate a new reconstruction algorithm, with new UI for taking parameters.  
-  i) Integrate new version of gia_roots, with new UI for taking parameters.  
   
 2) Integrating with database.    5 months  
   a) Become familiar with entire code.  
@@ -59,3 +57,5 @@
   b) Add stronger QC features. ?  
   c) Investigate how to do 3D reconstruction before segmentation. ?  
   d) Support different types of input images. ?  
+  e) Integrate a new reconstruction algorithm, with new UI for taking parameters.  
+  f) Integrate new version of gia_roots, with new UI for taking parameters.  
