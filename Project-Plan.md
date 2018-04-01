@@ -9,52 +9,54 @@
   
 2) Integrate “add a top line” as an option in the Rootwork and RootworkPerspective steps.    1 week  
   
-3) Integrating with database.    5 months  
+3) Integrating with database.    2.5 months  
   a) Become familiar with entire code.  
   b) Evaluate, choose and install correct DB system.  
   c) Design DB structure, with entities like "species", "experiment", "jar", "date", "run", "user", "config", etc.  
   d) Create indexes to increase performance.  
   e) Set up DB backups.  
-  f) Build data access layer in rsa-gia, make it easy to switch to another DB system in the future.  
-  g) Rewrite all file scan & parsing features in rsa-gia to use DB instead.  
-  h) Create UI windows to edit metadata in DB, like species, experiment, etc.  
-  i) Write script to do one-time scan of existing directory structure and import everything into DB.  
-  j) Write documentation on DB installation instructions.  
   
-4) Improvements to main window.    1 month  
+4) Integrating with database.    2.5 months  
+  a) Build data access layer in rsa-gia, make it easy to switch to another DB system in the future.  
+  b) Rewrite all file scan & parsing features in rsa-gia to use DB instead.  
+  c) Create UI windows to edit metadata in DB, like species, experiment, etc.  
+  d) Write script to do one-time scan of existing directory structure and import everything into DB.  
+  e) Write documentation on DB installation instructions.  
+  
+5) Improvements to main window.    1 month  
   a) Improve filtering options.  
   b) Fix bugs in "Edit columns", e.g. missing RootworkPerspective columns and slow start.  
   c) Show metadata about each experiment.  
   d) Show better date & time information.  
   
-5) Improvements to review window and run selection windows.    1.5 months  
+6) Improvements to review window and run selection windows.    1.5 months  
   a) Show more useful information inside parentheses.  
   b) Create better UI to make it faster to use.  
   c) In run selection window, show all runs instead of only saved runs.  
   d) In run selection window, allow multiple selection.  
   e) Add filtering options.  
   
-6) Better gia_roots launch experience.    1 month  
+7) Better gia_roots launch experience.    1 month  
   a) Create new GUI window that takes gia_roots parameters and saves config file automatically.  
   b) Run gia_roots with entered parameters, show thumbnails from inside rsa-gia, and allow revision of parameters.  
   c) Make it optional to calculate descriptors.  
   
-7) Better Rootwork launch experience.    1 week  
+8) Better Rootwork launch experience.    1 week  
   a) Show results automatically in Meshlab.  
   b) Any other minor improvements.  
     
-8) Integrating new algorithms.    3 weeks  
+9) Integrating new algorithms.    3 weeks  
   a) Refactor and comment code to make it easy to integrate new 3D reconstruction algorithms.  
   b) Write documentation on how to do this in the future.  
   
-9) Improvements to QC.    < 1 week  
+10) Improvements to QC.    < 1 week  
   a) Fix QC2 window thumbnail visibility problem.  
   
-10) Creating program package.    3 weeks  
+11) Creating program package.    3 weeks  
   a) Allow easy installation on new computers in lab, resulting in more parallelization.  
   b) Allow easy installation in collaborators' labs.  
   
-11) Unclear tasks.  
+12) Unclear tasks.  
   a) Fix QC3 bugs. ?  
   b) Add stronger QC features. ?  
   c) Investigate how to do 3D reconstruction before segmentation. ?  
