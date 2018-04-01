@@ -1,10 +1,10 @@
 An important question is if rsa-gia should use a relational db (like MySQL) or a NoSQL/document db (like MongoDB). Both have advantages and disadvantages, so it is a difficult decision. But based on what we are planning to do, it seems that MySQL is a better choice than MongoDB.
 
-We are planning to create individual entities for "species", "experiment", "seed", "timepoint", "run", "user", "config", etc. For each of these entities, we want to allow different kinds of metadata to be added (and later edited). For example, for species, we can have a short name, binomial nomenclature, subspecies, variety, etc. For seed, we can have plant ID, seed weight, etc. For user, we can have username, lab, role, etc. And we have the following hierarchy:
-1 species contains n experiments
-1 experiment contains n seeds
-1 seed contains n timepoints
-1 timepoint contains n runs
+We are planning to create individual entities for "species", "experiment", "seed", "timepoint", "run", "user", "config", etc. For each of these entities, we want to allow different kinds of metadata to be added (and later edited). For example, for species, we can have a short name, binomial nomenclature, subspecies, variety, etc. For seed, we can have plant ID, seed weight, etc. For user, we can have username, lab, role, etc. And we have the following hierarchy:  
+1 species contains n experiments  
+1 experiment contains n seeds  
+1 seed contains n timepoints  
+1 timepoint contains n runs  
 In a relational db, each one of these entities would be a separate table, and with foreign keys we would build the hierarchical relationship between them. In a document db (like MongoDB), the hierarchy would be included completely in a JSON document. The root of the document would be the root of the hierarchy, which is species. But actually, the most important entity used by rsa-gia is not the species. It is the timepoint which is one dataset. If timepoint is so deep in the JSON document, then it will be difficult (and slow) to work with it in bulk queries. As an alternative, we could take the timepoint as the root of the JSON document, instead of species. The timepoint could contain metadata about the jar, experiment and species. But then we have repetition of this metadata in multiple timepoints. This makes it difficult to update the metadata of these entities globally.
 
 Also, in the future, we want to allow the user to be able to filter species, experiments, seeds, timepoints (datasets), etc. with flexible criteria. This is easy in relational dbs but difficult in document dbs for entities that are deep in the hierarchy or for entities that are repeated multiple times.
