@@ -13,3 +13,10 @@ Backup Information:
   Error Reporting: bioinfo-alerts@danforthcenter.org
 ```
 The admin should make sure that the DB server and the backup task are always running, that they have enough disk space, etc.
+
+# Moving Backup Task to Another Server
+
+* Install MariaDB-client on the new backup server.
+* Move the cron job code from the old backup server to the new backup server.
+* Create the backup directory with the correct permissions on the new backup server, and update it in the cron job code if needed.
+* Copy ~/.my.cnf from the old backup server to the new backup server.
