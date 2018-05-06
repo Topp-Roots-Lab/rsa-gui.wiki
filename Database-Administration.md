@@ -14,9 +14,16 @@ Backup Information:
 ```
 The admin should make sure that the DB server and the backup task are always running, that they have enough disk space, etc.
 
-# Moving Backup Task to Another Server
+## Moving DB to Another Server
 
-* Install MariaDB-client on the new backup server.
-* Move the cron job code from the old backup server to the new backup server.
-* Create the backup directory with the correct permissions on the new backup server, and update it in the cron job code if needed.
-* Copy ~/.my.cnf from the old backup server to the new backup server.
+* Follow [these instructions](https://mariadb.com/kb/en/library/yum/) to install MariaDB on the new server.
+* Take a full backup of the old rsa_gia DB and restore it on the new server.
+* Recreate the old MariaDB users on the new server. Or, take a full backup of the old mysql DB and restore it on the new server.
+* Update the server name in the cron job code of the backup task.
+
+## Moving Backup Task to Another Server
+
+* Follow [these instructions](https://mariadb.com/kb/en/library/yum/) to install MariaDB-client on the new server.
+* Move the cron job code from the old server to the new server.
+* Create the backup directory with the correct permissions on the new server, and update it in the cron job code if needed.
+* Copy ~/.my.cnf from the old server to the new server.
