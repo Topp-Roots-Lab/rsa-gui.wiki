@@ -32,5 +32,5 @@ The admin should make sure that the DB server and the backup task are always run
 ### Changing DB Login
 
 * Change the username and password on the DB server.
-* Update ~/.my.conf on the backup server.
+* Update ~/.my.cnf on the backup server.
 * Update the default.properties file next to rsa-gia.jar.
