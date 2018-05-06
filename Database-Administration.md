@@ -18,7 +18,7 @@ The admin should make sure that the DB server and the backup task are always run
 
 * Follow [these instructions](https://mariadb.com/kb/en/library/yum/) to install MariaDB on the new server.
 * Take a full backup of the old rsa_gia DB and restore it on the new server.
-* Recreate the old MariaDB users on the new server. Or, take a full backup of the old mysql DB and restore it on the new server.
+* Recreate the old MariaDB users and permissions on the new server. Or, take a full backup of the old mysql DB and restore it on the new server.
 * Update the server name in the cron job code of the backup task.
 * Update the server name in the default.properties file next to rsa-gia.jar.
 
