@@ -33,4 +33,4 @@ The admin should make sure that the DB server and the backup task are always run
 
 * Change the username and password on the DB server.
 * Update ~/.my.cnf on the backup server.
-* Update the default.properties file next to rsa-gia.jar.
+* Update the rsa-gia source code (in file src/org/danforthcenter/genome/rootarch/rsagia/app2/App.java), rebuild rsa-gia.jar, and copy it to its usual location.
