@@ -61,7 +61,7 @@
   b) Add batch import for seed metadata to database.
   c) Add a new window for adding/editing valid genotypes.
   
-13) Unclear tasks.
+13) Unclear tasks.  
   a) Fix QC3 bugs. ?  
   b) Add stronger QC features. ?  
   c) Investigate how to do 3D reconstruction before segmentation. ?  
