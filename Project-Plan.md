@@ -57,9 +57,9 @@
   b) Allow easy installation in collaborators' labs.  
   
 12) Additional metadata editing windows.    3 weeks
-  a) Add a filter/search window for finding seeds when editing seed metadata.
-  b) Add batch import for seed metadata to database.
-  c) Add a new window for adding/editing valid genotypes.
+  a) Add a filter/search window for finding seeds when editing seed metadata.  
+  b) Add batch import for seed metadata to database.  
+  c) Add a new window for adding/editing valid genotypes.  
   
 13) Unclear tasks.  
   a) Fix QC3 bugs. ?  
