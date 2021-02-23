@@ -11,4 +11,4 @@ The code is a two-character length alias for the organism, often the initial of 
 species_names=corn,pennycress
 species_codes=Zm,Ta
 ```
-The propties file is loaded when the application starts, so restart it after any changes.
+The properties file is loaded when the application starts, so restart it after any changes.
